@@ -1,0 +1,38 @@
+[
+  {
+    "name": "LiA - aplicativo",
+    "url": "https://freitas-finance.vercel.app/",
+    "icon": "https://icons.duckduckgo.com/ip3/freitas-finance.vercel.app.ico",
+    "slug": "li-a-aplicativo",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 48,
+    "timeDay": 48,
+    "timeWeek": 48,
+    "timeMonth": 48,
+    "timeYear": 48,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "LiA - servidor e banco de dados",
+    "url": "https://freitas-finance.vercel.app/api/health",
+    "icon": "https://icons.duckduckgo.com/ip3/freitas-finance.vercel.app.ico",
+    "slug": "li-a-servidor-e-banco-de-dados",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 581,
+    "timeDay": 581,
+    "timeWeek": 581,
+    "timeMonth": 581,
+    "timeYear": 581,
+    "dailyMinutesDown": {}
+  }
+]
